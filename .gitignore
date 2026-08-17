@@ -1,0 +1,12 @@
+.vs/
+.vscode/
+.idea/
+build/
+cmake-build-*/
+out/
+
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
